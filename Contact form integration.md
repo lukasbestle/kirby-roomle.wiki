@@ -93,11 +93,7 @@ Success!
 <?php if ($configuration): ?>
 <h2>Configuration data</h2>
 <h3><?= esc($configuration->label()) ?></h3>
-<p>
-    W <?= esc($configuration->widthLabel()) ?> /
-    H <?= esc($configuration->heightLabel()) ?> /
-    D <?= esc($configuration->depthLabel()) ?>
-</p>
+<p><?= esc($configuration->size()) ?></p>
 
 <?= $configuration->perspectiveImage()->html(['class' => 'configuration-image']) ?>
 
