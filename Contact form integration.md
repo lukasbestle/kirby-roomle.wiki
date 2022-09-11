@@ -63,8 +63,8 @@ The controller passes two variables to our form template, `$configuration` with 
 We can now use these variables in `site/templates/form.php` to display both the contact form and the product configuration:
 
 ```php
-<?php if ($configuration): ?>
-<a href="<?= $configuration->configuratorUrl() ?>">Back to the configurator</a>
+<?php if ($configuration && $url = $configuration->configuratorUrl()): ?>
+<a href="<?= esc($url, 'attr') ?>">Back to the configurator</a>
 <?php endif ?>
 
 <form action="<?= $page->url() ?>" method="POST">
