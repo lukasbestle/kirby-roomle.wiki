@@ -16,7 +16,7 @@ You can get started on the [Installation](Installation) page and follow the link
 
 ### Optional features
 
-- Integration for the "request product" button
+- Integration for the "request product"/"request plan"/"add to cart" button
   - [Contact form integration](Contact-form-integration)
   - [Shop integration](Shop-integration)
 
