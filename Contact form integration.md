@@ -98,8 +98,8 @@ Success!
 <?= $plan->thumbnail()->html(['class' => 'configuration-image']) ?>
 <?php endif ?>
 
-<?php foreach ($plan->items() as $item): ?>
-<h3><?= esc($item->label()) ?></h3>
+<?php foreach ($plan->groupedItems() as $item): ?>
+<h3><?= esc($item->count()) ?>x <?= esc($item->label()) ?></h3>
 <p><?= esc($item->size()) ?></p>
 
 <?= $item->perspectiveImage()->html(['class' => 'configuration-image']) ?>
