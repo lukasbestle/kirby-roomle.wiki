@@ -1,6 +1,6 @@
-# Roomle for Kirby 3 – Documentation
+# Roomle for Kirby – Documentation
 
-Welcome to the documentation of the Roomle plugin for Kirby 3. The docs will show you how to set up the plugin initially, how to configure the embedded configurator and how to use the plugin.
+Welcome to the documentation of the Roomle plugin for Kirby. The docs will show you how to set up the plugin initially, how to configure the embedded configurator and how to use the plugin.
 
 ## Installation and Setup
 
